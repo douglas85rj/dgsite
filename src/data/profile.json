@@ -126,7 +126,7 @@
         "• Creation of Standard Operating Procedures (SOPs) and contingency plans for internal and external support and response to critical incidents, supporting operational governance and agility in containing failures.",
         "• Deployment of SD-WAN with two links, keeping the environment online when one link fails.",
         "Corporate phone: Contract management and 3CX platform",
-        "- Platform stack: React, Java, SQL, Linux, JavaScript, Node.js"
+        "- Platform stack: Computer Networks, Fortigate, VPN, Linux, Network Security, Windows Server, Active directory, Onpremise"
       ],
       "description_es": [
         "• Experiencia en seguridad perimetral con Fortinet FortiGate 60E (reglas de firewall, políticas de acceso, VPN entre unidades e integración con Active Directory), basada en recursos de alta disponibilidad y políticas de seguridad/UTM.",
@@ -137,7 +137,7 @@
         "• Creación de procedimientos operativos estándar (SOP) y planes de contingencia para el soporte interno y externo y la respuesta ante incidentes críticos, lo que favorece la gobernanza operativa y la agilidad para contener fallos.",
         "Implementación de SD-WAN con dos enlaces, manteniendo el entorno en línea en caso de fallo de uno de ellos.",
         "Teléfono corporativo: Gestión de contratos y plataforma 3CX.",
-        "- Platform stack: React, Java, SQL, Linux, JavaScript, Node.js"
+        "- Platform stack: Redes de Computadores, Fortigate, VPN, Linux, Seguridad de Redes, Windows Server, Active directory, Onpremise"
       ],
       "description_pt": [
         "• Atuação na segurança perimetral com Fortinet FortiGate 60E (regras de firewall, políticas de acesso, VPN entre unidades e integração com Active Directory), com base técnica em recursos de alta disponibilidade e políticas de segurança/UTM.",
@@ -148,7 +148,7 @@
         "• Criação de Procedimentos Operacionais Padrão (POPs) e planos de contorno para atendimentos internos e externos e resposta a incidentes críticos, apoiando a governança operacional e a agilidade na contenção de falhas.",
         "• Implantação de SD-WAN com dois links, mantendo o ambiente no ar quando um link cai.",
         "• Telefone corporativo: Gestão de contrato e plataforma 3CX",
-        "- Platform stack: React, Java, SQL, Linux, JavaScript, Node.js"
+        "- Platform stack: Redes de Computadores, Fortigate, VPN, Linux, Segurança de Redes, Windows Server, Active directory, Onpremise"
       ]
     },
     {
