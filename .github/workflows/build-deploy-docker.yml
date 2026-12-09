@@ -8,23 +8,26 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-
-concurrency:
-  group: docker-image
-  cancel-in-progress: true
+  contents: read
 
 env:
   IMAGE_NAME: docker.io/douglas85rj/dgsite
 
 jobs:
   build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
+    runs-on: ubuntu-26.04-arm
+    concurrency:
+      group: docker-image-${{ github.ref }}
+      cancel-in-progress: true
+    permissions:
+      contents: write
 
-      - uses: docker/setup-qemu-action@v3
-      - uses: docker/setup-buildx-action@v3
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
 
       - name: Validate Docker Hub credentials
         env:
@@ -33,7 +36,6 @@ jobs:
         run: |
           if [ -z "$DOCKERHUB_USERNAME" ] || [ -z "$DOCKERHUB_TOKEN" ]; then
             echo "::error::Missing DOCKERHUB_USERNAME or DOCKERHUB_TOKEN repository secrets."
-            echo "::error::Configure both secrets in GitHub: Settings > Secrets and variables > Actions."
             exit 1
           fi
 
@@ -65,10 +67,20 @@ jobs:
           IMAGE_NAME: ${{ env.IMAGE_NAME }}
           IMAGE_TAG: sha-${{ github.sha }}
 
-      - name: Commit GitOps change
+      - name: Commit and push GitOps change
+        env:
+          BRANCH_NAME: ${{ github.ref_name }}
+          SHORT_SHA: ${{ github.sha }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add charts/dgsite/values.yaml
-          git diff --cached --quiet || git commit -m "chore: deploy image sha-${GITHUB_SHA::12} [skip ci]"
-          git push
+
+          if git diff --cached --quiet; then
+            echo "No changes in charts/dgsite/values.yaml to commit."
+            exit 0
+          fi
+
+          git commit -m "chore: deploy image sha-${SHORT_SHA:0:12} [skip ci]"
+          git pull --rebase origin "$BRANCH_NAME"
+          git push origin "$BRANCH_NAME"
