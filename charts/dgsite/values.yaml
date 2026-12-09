@@ -1,6 +1,6 @@
 image:
   repository: docker.io/douglas85rj/dgsite
-  tag: sha-9996dc38d5b447d6ae5b510d197f443402bb885e
+  tag: sha-03a438253e6e58e9b6732184497b49d510704987
   pullPolicy: IfNotPresent
 replicaCount: 2
 service:
