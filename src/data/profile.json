@@ -1,8 +1,8 @@
 {
   "name": "Douglas",
   "lastName": "Souza",
-  "title": "Infrastructure Solutions Analyst  - DevOps / Cloud Engineer",
-  "title_pt": "Analista de Soluções de Infraestrutura - Engenheiro DevOps / Cloud",
+  "title": "Infrastructure Engineer & DevOps",
+  "title_pt": "Engenheiro de Infraestrutura - Engenheiro DevOps",
   "careerStartYear": 2011,
   "contact": {
     "email": "douglas85rj@gmail.com",
@@ -11,7 +11,7 @@
     "website": "https://douglas85rj.github.io/dgsite/"
   }, 
 
-  "skills": ["Grafana", "AWS", "Terraform", "Docker", "GitLab CI", "Azure", "Bash", "javascript", "Go", "Kubernetes", "Linux", "Jenkins", "GitOps", "ArgoCD", "Helm"],
+  "skills": ["Grafana", "AWS", "Terraform", "Docker", "Git", "Azure", "Bash", "Firewall", "Go", "Kubernetes", "Linux", "Redes", "GitOps", "ArgoCD", "Helm"],
   "badges": [
     {
       "url": "https://www.credly.com/earner/earned/badge/a710651e-82d2-41b9-83ab-6128ce5a94ae",
@@ -34,14 +34,13 @@
     
   ],
   "description": [
-    "Infrastructure Solutions Analyst with over 18 years of experience in IT (support, Windows/Linux administration, full-stack development, and cloud). Currently at Hitss Brasil, I monitor critical digital advertising platforms with Grafana and GCP. My focus is on making systems more reliable and eliminating manual work. I created integrated alerts between Grafana and Slack, a knowledge base, and automations in SQL (Oracle and MySQL) that helped reduce incidents escalated to the development team by 30%. My team is working on implementing an AI agent (Microsoft Copilot) that consults this base to support incident resolution. I am directing my career towards DevOps, with certifications in AWS, Azure, and OCI and practical projects in Terraform, Docker, and CI/CD in my portfolio."
+"Infrastructure, Networks and Information Security Specialist with over 10 years of experience in corporate connectivity, perimeter security, servers (Linux/Windows) and support for critical environments. At Global Hitss, I work on the response and root cause analysis of critical incidents and monitoring with Grafana, Zabbix, Tsuru and GCP, having reduced incident escalation by 30% through proactive alerts, automation and operational documentation. Previously, in more than 10 years at CAEFE, I worked directly with Fortinet FortiGate (firewall rules, access policies, integration with AD and VPNs between regional units), activation of data links and Access Points, network/cabling restructuring, monitoring with Zabbix, ITSM with GLPI, creation of POPs/contingency plans and management of operators and SLAs.Stack & Skills: Fortinet FortiGate, VPN, Networks and Connectivity, Zabbix, Grafana, GLPI, POPs/Playbooks, Operator and SLA Management, Linux, Windows Server, Active Directory, Docker, Terraform, Kubernetes and Cloud (AWS, Azure, GCP, OCI)."
   ],
   "description_es": [
-    "Analista de soluciones de infraestructura con más de 18 años de experiencia en TI (soporte, administración de Windows/Linux, desarrollo full stack y cloud). Actualmente en Hitss Brasil, monitoreo plataformas críticas de publicidad digital con Grafana y GCP. Mi enfoque es hacer que los sistemas sean más confiables y eliminar el trabajo manual. Creé alertas integradas entre Grafana y Slack, una base de conocimiento y automatizaciones en SQL (Oracle y MySQL) que ayudaron a reducir en un 30% los incidentes escalados al equipo de desarrollo. Mi equipo está trabajando en la implementación de un agente de IA (Microsoft Copilot) que consulta esta base para apoyar la resolución de incidentes. Estoy dirigiendo mi carrera hacia DevOps, con certificaciones en AWS, Azure y OCI y proyectos prácticos en Terraform, Docker y CI/CD en mi portafolio."    
-   ],
-  "description_pt": [
-    "Analista de infraestrutura com mais de 18 anos em TI (suporte, administração Windows/Linux, desenvolvimento full stack e cloud). Hoje, na Hitss Brasil, monitoro plataformas críticas de publicidade digital com Grafana e GCP. Meu foco é deixar sistemas mais confiáveis e eliminar trabalho manual. Criei alertas integrados entre Grafana e Slack, uma base de conhecimento e automações em SQL (Oracle e MySQL) que ajudaram a reduzir em 30% os incidentes escalados ao time de desenvolvimento. Minha equipe trabalha na implantação de um agente de IA (Microsoft Copilot) que consulta essa base para apoiar a resolução de incidentes. Estou direcionando minha carreira para DevOps, com certificações em AWS, Azure e OCI e projetos práticos em Terraform, Docker e CI/CD no meu portfólio"
+"Especialista en Infraestructura, Redes y Seguridad de la Información con más de 10 años de experiencia en conectividad corporativa, seguridad perimetral, servidores (Linux/Windows) y soporte de entornos críticos. En Global Hitss, trabajo en la respuesta y análisis de causa raíz de incidentes críticos y en el monitoreo con Grafana, Zabbix, Tsuru y GCP, habiendo reducido en un 30% la escalada de incidentes mediante alertas proactivas, automatización y documentación operativa. Anteriormente, durante más de 10 años en CAEFE, trabajé directamente con Fortinet FortiGate (reglas de firewall, políticas de acceso, integración con AD y VPNs entre unidades regionales), activación de enlaces de datos y puntos de acceso, reestructuración de red/cableado, monitoreo con Zabbix, ITSM con GLPI, creación de POPs/planes de contingencia y gestión de operadores y SLAs.Stack & Competencias: Fortinet FortiGate, VPN, Redes y Conectividad, Zabbix, Grafana, GLPI, POPs/Playbooks, Gestión de Operadores y SLAs, Linux, Windows Server, Active Directory, Docker, Terraform, Kubernetes y Cloud (AWS, Azure, GCP, OCI)."
   ],
+  "description_pt": [
+"Especialista em Infraestrutura, Redes e Segurança da Informação com mais de 10 anos de experiência em conectividade corporativa, segurança perimetral, servidores (Linux/Windows) e sustentação de ambientes críticos. Na Global Hitss, atuo na resposta e análise de causa raiz de incidentes críticos e no monitoramento com Grafana, Zabbix, Tsuru e GCP, tendo reduzido em 30% o escalonamento de ocorrências por meio de alertas proativos, automações e documentação operacional. Anteriormente, em mais de 10 anos na CAEFE, atuei diretamente com Fortinet FortiGate (regras de firewall, políticas de acesso, integração com AD e VPNs entre unidades regionais), ativação de links de dados e Access Points, reestruturação de rede/cabeamento, monitoramento com Zabbix, ITSM com GLPI, criação de POPs/planos de contorno e gestão de operadoras e SLAs.Stack & Competências: Fortinet FortiGate, VPN, Redes e Conectividade, Zabbix, Grafana, GLPI, POPs/Playbooks, Gestão de Operadoras e SLAs, Linux, Windows Server, Active Directory, Docker, Terraform, kubernetes e Cloud (AWS, Azure, GCP, OCI)."  ],
   "profileImage": {
     "src": "img/sitelogo.png",
     "alt": "Photo of me (Douglas)"
@@ -58,26 +57,23 @@
       "title": "Infrastructure Solutions Analyst",
       "subtitle": "Hitss Brazil",
       "description": [
-        "• Platform Monitoring and Support: Direct involvement in AdTech operations (linear and digital sales). Monitoring of application availability, performance, and health using Grafana, GCP logs, and Tsuru (Globo’s internal PaaS, designed to accelerate deployments and simplify cloud-based application management).",
-"• Technical Documentation and GitOps: Maintenance and updates for the team’s internal documentation portal and runbooks, hosted on GitLab, utilizing GitOps practices for version control and continuous deployment of content.",
-"• Automation and Generative AI: Development of automation scripts in Bash/Python and the use of Artificial Intelligence tools to assist in incident investigation and documentation enhancement—technically validating AI-generated suggestions while ensuring compliance with data protection policies and API integration standards.",
-"• Incident Management and Databases: Handling critical support tickets (L2), conducting root cause analysis, and implementing technical solutions and workarounds, including performing advanced queries on MySQL and Oracle databases.",
-"- Platform stack: Grafana, GCP, SQL, Monitoring, AWS, Oracle, Tsuru, Zabbix, Linux, Bash",
-        "- Platform stack: Grafana, GCP, SQL, Monitoring, AWS, Oracle, tsuru, zabbix, Linux, Bash, GitLab"
+       "• Incident Management and Monitoring: Responsible for the analysis and resolution of critical incidents in Globo's AdTech operations, utilizing Grafana, Zabbix, Tsuru, and GCP for monitoring and alerting. Implemented proactive alerts integrated with Slack, knowledge base, and SQL automations (Oracle and MySQL), resulting in a 30% reduction in escalated incidents to the development team.",
+        "• AI-Driven Incident Diagnosis: Developed and deployed an AI agent to assist in diagnosing critical incidents by querying Slack threads and documentation, including Globo Service, leading to faster response times.",
+        "• Platform Continuity and Visibility: Ensured the continuity and visibility of AdTech platforms",
+        "- Platform stack: Grafana, GCP, Zabbix, Monitoring, AWS, Oracle, tsuru, Linux, Bash, GitLab"
       ],
       "description_es": [
-        "• Monitoreo y Soporte de Plataformas: Participación directa en la operación de AdTech (venta lineal y digital). Monitoreo de la disponibilidad, el rendimiento y el estado de las aplicaciones mediante el uso de Grafana, registros (logs) de GCP y Tsuru (PaaS interno de Globo, enfocado en acelerar los despliegues y facilitar la gestión de aplicaciones en la nube).",
-"• Documentación Técnica y GitOps: Mantenimiento y actualización del portal interno de documentación y *runbooks* del equipo, alojado en GitLab, empleando prácticas de GitOps para el control de versiones y el despliegue continuo del contenido.",
-"• Automatización y uso de IA Generativa: Creación de scripts de automatización en Bash/Python y utilización de herramientas de Inteligencia Artificial para apoyar la investigación de incidentes y la mejora de la documentación, validando técnicamente las sugerencias y respetando las políticas de protección de datos e integraciones mediante API.",
-"• Gestión de Incidentes y Bases de Datos: Atención de incidencias críticas (N2), investigación de la causa raíz y aplicación de soluciones y alternativas técnicas, realizando consultas avanzadas en bases de datos MySQL y Oracle.",
-        "- Platform stack: Grafana, GCP, SQL, Monitoring, AWS, Oracle, tsuru, zabbix, Linux, Bash, Gitlab"
+        "• Gestión de incidentes y monitoreo: Responsable del análisis y la resolución de incidentes críticos en las operaciones AdTech de Globo, utilizando Grafana, Zabbix, Tsuru y GCP para el monitoreo y las alertas.",
+        "• Diagnóstico de incidentes con IA: Desarrollo e implementación de un agente de IA para asistir en el diagnóstico de incidentes críticos mediante consultas a hilos de Slack y documentación.",
+        "• Continuidad y visibilidad de la plataforma: Garantización de la continuidad y visibilidad de las plataformas AdTech.",
+        "- Platform stack: Grafana, GCP, Zabbix, Monitoring, AWS, Oracle, tsuru, Linux, Bash, GitLab"
       ],
       "description_pt": [
-        "* Monitoramento e Sustentação de Plataformas: Atuação direta na operação de AdTech (venda linear e digital). Monitoramento de disponibilidade, desempenho e saúde das aplicações utilizando Grafana, logs do GCP e Tsuru (PaaS interno da Globo, focado em acelerar deploys e facilitar o gerenciamento de apps em nuvem).",
-        "• Documentação Técnica e GitOps: Manutenção e atualização do portal interno de documentações e runbooks da equipe, hospedado no GitLab, utilizando práticas de GitOps para versionamento e deploy contínuo do conteúdo.",
-        "• Automação e Uso de IA Generativa: Criação de scripts de automação em Bash/Python e utilização de ferramentas de Inteligência Artificial para apoiar na investigação de incidentes e aprimoramento de documentação, validando tecnicamente as sugestões e respeitando políticas de proteção de dados e integrações via API.",
-        "• Gestão de Incidentes e Banco de Dados: Atendimento a chamados críticos (N2), investigação de causa raiz e aplicação de soluções e contornos técnicos realizando consultas avançadas em bancos de dados MySQL e Oracle.",
-        "- Platform stack: Grafana, GCP, SQL, Monitoring, AWS, Oracle, tsuru, zabbix, Linux, Bash, GitLab"
+        "• Redução em 30% dos incidentes escalados ao time de desenvolvimento ao estruturar alertas integrados ao Slack, base de conhecimento e automações em SQL (Oracle e MySQL).",
+        "•  Aceleração do diagnóstico e  tempo de resposta em incidentes críticos utilizando um agente de IA desenvolvido pela equipe para consultar threads do Slack e documentação (incluindo Globo Service).",
+        "• Acompanhamento sobre a continuidade e a visibilidade de plataformas de AdTech (publicidade digital e linear) por meio de monitoramento contínuo em Grafana, Tsuru e GCP",
+        "• Direcionamento de falhas e cenários de alto consumo de recursos com agilidade junto aos times de desenvolvimento e DevOps, reduzindo o atrito na resolução de ocorrências.",
+        "- Platform stack: Grafana, GCP, Zabbix, Monitoring, AWS, Oracle, tsuru, Linux, Bash, GitLab"
         
       
       ]
