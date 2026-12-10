@@ -42,8 +42,10 @@
   "description_pt": [
 "Especialista em Infraestrutura, Redes e Segurança da Informação com mais de 10 anos de experiência em conectividade corporativa, segurança perimetral, servidores (Linux/Windows) e sustentação de ambientes críticos. Na Global Hitss, atuo na resposta e análise de causa raiz de incidentes críticos e no monitoramento com Grafana, Zabbix, Tsuru e GCP, tendo reduzido em 30% o escalonamento de ocorrências por meio de alertas proativos, automações e documentação operacional. Anteriormente, em mais de 10 anos na CAEFE, atuei diretamente com Fortinet FortiGate (regras de firewall, políticas de acesso, integração com AD e VPNs entre unidades regionais), ativação de links de dados e Access Points, reestruturação de rede/cabeamento, monitoramento com Zabbix, ITSM com GLPI, criação de POPs/planos de contorno e gestão de operadoras e SLAs.Stack & Competências: Fortinet FortiGate, VPN, Redes e Conectividade, Zabbix, Grafana, GLPI, POPs/Playbooks, Gestão de Operadoras e SLAs, Linux, Windows Server, Active Directory, Docker, Terraform, kubernetes e Cloud (AWS, Azure, GCP, OCI)."  ],
   "profileImage": {
-    "src": "img/sitelogo.png",
-    "alt": "Photo of me (Douglas)"
+    "src": "img/profile.jpg",
+    "alt": "Photo of Douglas",
+    "width": 576,
+    "height": 768
   },
   "learnMoreLink": {
     "url": "/docs/site-infrastructure"

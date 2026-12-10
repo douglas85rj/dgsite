@@ -111,14 +111,11 @@ const LABELS = {
 // ── Image loading ─────────────────────────────────────────────────────
 
 /**
- * Loads an image from a path relative to the site origin and returns a data URL.
+ * Loads an image relative to the site's base URL and returns a data URL.
  * Falls back to null on any load error so the PDF can still be generated.
  */
-function loadImage(src) {
-  const url = src.startsWith('http')
-    ? src
-    : `${window.location.origin}/${src}`;
-
+function loadImage(src, baseUrl) {
+  const url = new URL(src, new URL(baseUrl, window.location.origin)).toString();
   return new Promise((resolve) => {
     const img = new Image();
     img.crossOrigin = 'anonymous';
@@ -138,11 +135,8 @@ function loadImage(src) {
  * Loads an image, clips it to a circle using a canvas, and returns a data URL.
  * The `canvasSize` controls resolution (pixels); larger = sharper in the PDF.
  */
-function loadCircularImage(src, canvasSize = 300) {
-  const url = src.startsWith('http')
-    ? src
-    : `${window.location.origin}/${src}`;
-
+function loadCircularImage(src, canvasSize = 300, baseUrl = '/') {
+  const url = new URL(src, new URL(baseUrl, window.location.origin)).toString();
   return new Promise((resolve) => {
     const img = new Image();
     img.crossOrigin = 'anonymous';
@@ -203,14 +197,14 @@ function drawText(doc, text, x, y, width, sizePt, color, style = 'normal', gapAf
 const yearsExp   = new Date().getFullYear() - profileData.careerStartYear;
 const resolveText = (text) => text.replace('{yearsExp}', yearsExp);
 
-export async function downloadResume(locale = 'en') {
+export async function downloadResume(locale = 'en', baseUrl = '/') {
   const { jsPDF } = await import('jspdf');
   const L = LABELS[locale] || LABELS.en;
 
   // Load all images in parallel before drawing anything
   const [profileImgData, ...badgeImgData] = await Promise.all([
-    loadCircularImage(profileData.profileImage.src, 300),
-    ...profileData.badges.map(b => loadImage(b.image)),
+    loadCircularImage(profileData.profileImage.src, 300, baseUrl),
+    ...profileData.badges.map(b => loadImage(b.image, baseUrl)),
   ]);
 
   const doc    = new jsPDF({ unit: 'mm', format: 'a4' });

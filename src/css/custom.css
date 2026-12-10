@@ -4,8 +4,6 @@
  * work well for content-centric websites.
  */
 
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap');
-
 /* You can override the default Infima variables here. */
 :root {
   --ifm-color-primary: #6699cc;
@@ -63,6 +61,17 @@
     0 0 60px rgba(102, 153, 204, 0.15);
   animation: float 5s ease-in-out infinite;
   margin-bottom: 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 [data-theme='dark'] .profileimg {

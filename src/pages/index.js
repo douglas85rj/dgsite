@@ -43,10 +43,11 @@ const UI = {
   },
 };
 
-function HomepageHeader({ locale }) {
+function HomepageHeader({ locale, baseUrl }) {
   const ui = UI[locale] || UI.en;
   const description = loc(locale, profileData, 'description');
   const learnMoreUrl = useBaseUrl(profileData.learnMoreLink.url);
+  const profileImageUrl = useBaseUrl(profileData.profileImage.src);
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
@@ -71,9 +72,16 @@ function HomepageHeader({ locale }) {
           </div>
           <div className={clsx('col', 'profileimg-container', styles.heroImageCol)}>
             <div className={styles.profileImgWrapper}>
-              <img src={profileData.profileImage.src} alt={profileData.profileImage.alt} className="profileimg" />
+              <img
+                src={profileImageUrl}
+                alt={profileData.profileImage.alt}
+                width={profileData.profileImage.width}
+                height={profileData.profileImage.height}
+                fetchPriority="high"
+                className="profileimg"
+              />
             </div>
-            <button onClick={() => downloadResume(locale)} className={styles.resumeButton}>
+            <button onClick={() => downloadResume(locale, baseUrl)} className={styles.resumeButton}>
               <svg viewBox="0 0 24 24" className={styles.resumeIcon} aria-hidden="true">
                 <path d="M12 16l-5-5 1.41-1.41L11 13.17V4h2v9.17l2.59-2.58L17 11l-5 5zm-7 4v-2h14v2H5z"/>
               </svg>
@@ -221,7 +229,7 @@ export default function Home() {
     <Layout
       title={`${siteConfig.title}`}
       description="Douglas Souza">
-      <HomepageHeader locale={locale} />
+      <HomepageHeader locale={locale} baseUrl={siteConfig.baseUrl} />
       <div className={styles.sectionDivider} />
       <main>
         <Experience locale={locale} />

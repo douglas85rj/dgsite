@@ -3,10 +3,12 @@ FROM node:24-alpine AS builder
 ARG DOCUSAURUS_CONF_URL='http://localhost:80'
 ARG DOCKER_IMAGE_TAG='local'
 
-COPY . .
+COPY package.json package-lock.json ./
 RUN npm config delete proxy; npm config delete https-proxy; npm ci
+COPY . .
 RUN npm run build
 
 FROM nginx:mainline-alpine-slim
 
 COPY --from=builder /build /usr/share/nginx/html
+COPY nginx/default.conf /etc/nginx/conf.d/default.conf

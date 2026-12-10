@@ -158,6 +158,10 @@ creates the site Deployment and Service and can create the configured Ingress.
 The chart values define the container image repository, image tag, replica
 count, service, and ingress settings.
 
+The container's `nginx/default.conf` compresses text responses, applies
+immutable long-term caching to fingerprinted assets, and requires HTML
+revalidation so deployments become visible promptly.
+
 Argo CD watches the chart path directly in this repository. A change to the
 chart or its values is therefore a GitOps change and is reconciled by Argo CD
 after the bootstrap is operational.

@@ -7,6 +7,23 @@ const config = {
   title: 'Douglas',
   tagline: 'Devops Engineer',
   favicon: 'img/favicon.ico',
+  headTags: [
+    {
+      tagName: 'link',
+      attributes: { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+    },
+    {
+      tagName: 'link',
+      attributes: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'stylesheet',
+        href: 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap',
+      },
+    },
+  ],
 
   // TO DO Set the production url of your site here
   url: urlvar,
@@ -63,8 +80,8 @@ const config = {
       navbar: {
         title: 'Me',
         logo: {
-          alt: 'My Site Logo',
-          src: 'img/sitelogo.png',
+          alt: 'Douglas profile photo',
+          src: 'img/profile.jpg',
         },
         items: [
           {
